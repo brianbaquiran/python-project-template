@@ -8,6 +8,10 @@ build/
 dist/
 
 # Environments
+.env
+.env.*
+!.env.example
+*.local.*
 .venv/
 venv/
 

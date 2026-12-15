@@ -46,9 +46,9 @@ if ((Test-Path "src\package_name") -and ($pkgName -ne "package_name")) {
 
 if (Get-Command uv -ErrorAction SilentlyContinue) {
     uv sync
-    uv run pre-commit install
+    uv run pre-commit install -f
 } elseif (Get-Command pre-commit -ErrorAction SilentlyContinue) {
-    pre-commit install
+    pre-commit install -f
 }
 
 Write-Host "Initialized $Name at $targetDir (package: $pkgName)"
